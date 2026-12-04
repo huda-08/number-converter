@@ -1,4 +1,4 @@
-# Number System Convertor
+# Number System Converter
 
 A simple web app that converts numbers between binary, octal, decimal and hexadecimal. Built as my first JavaScript project while learning web development as an ECE student.
 
