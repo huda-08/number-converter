@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.card {
+  max-width: 420px;
+  margin: 40px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+}
+label {
+  display: block;          /* each label on its own line */
+  margin-top: 16px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;             /* full width of the card */
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background: #0f7b6c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0a5a4f;     /* darker when the mouse is over it */
+}
+
+#error {
+  color: red;
+}
+
+#results {
+  list-style: none;        /* removes the bullet points */
+  padding: 0;
+  font-size: 18px;
+}
+
+#results li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}

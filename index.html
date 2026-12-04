@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number System Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Number System Converter</h1>
+    <p>Convert between binary, octal, decimal and hexadecimal.</p>
+
+    <label for="number">Enter a number</label>
+    <input type="text" id="number" placeholder="e.g. 1011">
+
+    <label for="base">It is in</label>
+    <select id="base">
+      <option value="2">Binary (base 2)</option>
+      <option value="8">Octal (base 8)</option>
+      <option value="10" selected>Decimal (base 10)</option>
+      <option value="16">Hexadecimal (base 16)</option>
+    </select>
+
+    <button id="convert">Convert</button>
+    <p id="error"></p>
+
+    <ul id="results">
+      <li>Binary: <span id="bin">-</span></li>
+      <li>Octal: <span id="oct">-</span></li>
+      <li>Decimal: <span id="dec">-</span></li>
+      <li>Hex: <span id="hex">-</span></li>
+    </ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
